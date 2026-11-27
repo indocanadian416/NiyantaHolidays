@@ -7,7 +7,7 @@ export default function SmartImage({ src, alt, gradient, className = '', eager =
   return (
     <div
       className={`smart-img ${className}`}
-      style={{ background: gradient || 'linear-gradient(135deg, #16335c, #0b1f3a)' }}
+      style={{ background: gradient || 'linear-gradient(135deg, #24395a, #1c2e4a)' }}
       role={failed ? 'img' : undefined}
       aria-label={failed ? alt : undefined}
     >

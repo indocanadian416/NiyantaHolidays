@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { brand, navLinks } from '../data/siteContent.js';
 
+const logoLight = `${import.meta.env.BASE_URL}brand/logo-light.png`;
+
 export default function Navbar({ onPlanTrip }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -25,10 +27,7 @@ export default function Navbar({ onPlanTrip }) {
     <header className={`navbar ${scrolled || open ? 'navbar--solid' : ''}`}>
       <nav className="navbar__inner container" aria-label="Main navigation">
         <a href="#top" className="wordmark" onClick={close} aria-label={`${brand.name} — back to top`}>
-          <span className="wordmark__mark" aria-hidden="true">N</span>
-          <span className="wordmark__text">
-            Niyanta <em>Holidays</em>
-          </span>
+          <img src={logoLight} alt={brand.name} width="161" height="54" />
         </a>
 
         <ul id="nav-menu" className={`navbar__links ${open ? 'is-open' : ''}`}>

@@ -9,7 +9,7 @@ export default function Hero({ onPlanTrip }) {
         src={hero.image}
         alt={hero.imageAlt}
         className="hero__bg"
-        gradient="linear-gradient(160deg, #16335c 0%, #0b1f3a 55%, #2f6f6a 100%)"
+        gradient="linear-gradient(160deg, #24395a 0%, #1c2e4a 55%, #2f6f6a 100%)"
         eager
       />
       <div className="hero__overlay" aria-hidden="true" />

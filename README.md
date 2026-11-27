@@ -24,6 +24,7 @@ Almost everything you'd want to change lives in **one file**: [`src/data/siteCon
 | What | Where in `siteContent.js` |
 | --- | --- |
 | Email & Instagram link | `brand` |
+| Logo, favicon, social image | files in `public/brand/` (from the brand kit) |
 | Hero headline, subheadline, buttons, image | `hero` |
 | Trust bar statements | `trustPoints` |
 | About text & stats | `about` |
@@ -47,6 +48,7 @@ Images are free Unsplash photos (Unsplash License). To swap one, find a photo on
 
 ```
 index.html                 SEO title, description, Open Graph tags, favicon
+public/brand/              Logo, app icon and social-share image (brand kit)
 vite.config.js             Vite config (relative base so it works on GitHub Pages)
 src/
   main.jsx                 App entry
@@ -69,3 +71,11 @@ One-time setting: **Settings → Pages → Build and deployment → Source: GitH
 ## How the enquiry form works
 
 There is no backend. When a visitor submits a valid form, the page shows a thank-you message and opens their email app with a pre-written enquiry (all form details included) addressed to `inq@niyantaholidays.com`. Clicking **Explore** on a destination card, or **Request Itinerary & Pricing** on the package, scrolls to the form and fills in the destination.
+
+## Brand
+
+Colours, logo and typography follow the Niyanta Holidays brand kit:
+
+- **Colours:** Navy `#1C2E4A`, Gold `#AE895E`, Ivory `#EAE4DB` (set at the top of `src/index.css`).
+- **Logo:** the light version of the horizontal logo is used on the navy header and footer.
+- **Font:** the brand font is **Nexa**, which needs a paid web licence. Until you have one, the site uses **Montserrat**, a free geometric font that looks very similar. With a Nexa web licence, add the font files and Nexa will be used automatically (it is already first in the font list).

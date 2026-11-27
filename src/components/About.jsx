@@ -6,7 +6,7 @@ export default function About({ onPlanTrip }) {
     <section id="about" className="section about" aria-labelledby="about-title">
       <div className="container about__grid">
         <div className="about__media">
-          <SmartImage src={about.image} alt={about.imageAlt} className="about__img" gradient="linear-gradient(135deg,#2f6f6a,#0b1f3a)" />
+          <SmartImage src={about.image} alt={about.imageAlt} className="about__img" gradient="linear-gradient(135deg,#2f6f6a,#1c2e4a)" />
           <div className="about__badge" aria-hidden="true">
             <span>Est.</span>
             <strong>2026</strong>

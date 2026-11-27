@@ -6,9 +6,8 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div className="footer__brand">
-          <a href="#top" className="wordmark wordmark--light">
-            <span className="wordmark__mark" aria-hidden="true">N</span>
-            <span className="wordmark__text">Niyanta <em>Holidays</em></span>
+          <a href="#top" className="wordmark wordmark--light" aria-label={`${brand.name} — back to top`}>
+            <img src={`${import.meta.env.BASE_URL}brand/logo-light.png`} alt={brand.name} width="167" height="56" loading="lazy" />
           </a>
           <p className="footer__tagline">{brand.tagline}</p>
         </div>

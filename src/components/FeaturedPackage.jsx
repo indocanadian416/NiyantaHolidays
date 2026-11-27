@@ -7,7 +7,7 @@ export default function FeaturedPackage({ onRequest }) {
       <div className="container">
         <article className="package__card">
           <div className="package__media">
-            <SmartImage src={p.image} alt={p.imageAlt} className="package__img" gradient="linear-gradient(135deg,#c9a227,#6b2e2e)" />
+            <SmartImage src={p.image} alt={p.imageAlt} className="package__img" gradient="linear-gradient(135deg,#ae895e,#6b2e2e)" />
             <span className="package__tag">{p.eyebrow}</span>
           </div>
           <div className="package__body">
